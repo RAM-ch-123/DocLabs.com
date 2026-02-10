@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+.glass-surface {
+  @apply bg-slate-900/60 border border-slate-500/20 backdrop-blur-xl shadow-glow-card;
+}
+
+.pill-button {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2 text-sm font-medium transition
+    hover:-translate-y-0.5 active:translate-y-0 active:scale-95;
+}
+
+.card-hover {
+  @apply transition duration-200 ease-out hover:-translate-y-1 hover:shadow-glow-primary hover:border-primary/60;
+}
+
